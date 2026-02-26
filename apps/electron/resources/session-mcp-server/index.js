@@ -33588,7 +33588,7 @@ For large files (>2000 lines), use {path, startLine, endLine} to select a portio
           },
           model: {
             type: "string",
-            enum: ["claude-opus-4-6", "claude-sonnet-4-5-20250929", "claude-haiku-4-5-20251001"],
+            enum: ["claude-opus-4-6", "claude-sonnet-4-6", "claude-haiku-4-5-20251001"],
             description: "Model to use. Defaults to Haiku (fastest, most cost-effective)"
           },
           systemPrompt: {
